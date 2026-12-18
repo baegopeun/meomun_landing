@@ -143,7 +143,7 @@ TEMPLATE = """<!doctype html>
 {foot}
     </nav>
     <div class="foot-meta">
-      <small>© 2026 꼬르륵</small>
+      <small>© 2026 배고픈 스튜디오</small>
       <small>YouTube는 Google LLC의 상표입니다.</small>
     </div>
   </footer>
